@@ -263,10 +263,67 @@ h1 {
   margin-bottom: 2rem;
 }
 
+.section-intro {
+  max-width: 38rem;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
+}
+
+.race-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.race-card {
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--panel);
+  box-shadow: 0 14px 36px rgba(18, 24, 35, 0.04);
+}
+
+.race-card h3 {
+  margin-bottom: 0.45rem;
+}
+
+.race-card p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.race-entry {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.race-entry h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.race-entry p {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
+
+.race-link {
+  display: inline-flex;
+  gap: 0.35rem;
+  margin-top: 0.8rem;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.race-link:hover {
+  text-decoration: underline;
 }
 
 .project-card {
@@ -370,7 +427,8 @@ h1 {
 
 @media (max-width: 760px) {
   .hero-grid,
-  .card-grid {
+  .card-grid,
+  .race-grid {
     grid-template-columns: 1fr;
   }
 
